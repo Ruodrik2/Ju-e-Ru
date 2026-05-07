@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para o meu amor ❤️</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Para o meu amor ❤️ </h1>
+            <p>Clique em qualquer lugar para ver nossa história... até agora</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="gallery">
+            <!-- Momento 1 -->
+            <div class="photo-item hidden">
+                <img src="./img/ju3.jpeg" alt="Foto 1">
+                <div class="caption">Nosso primeiro encontro e aquele frio na barriga ❤️❤️❤️</div>
+            </div>
+    
+            <!-- Momento 2 -->
+            <div class="photo-item hidden">
+                <img src="./img/ju4.jpeg" alt="Foto 2">
+                <div class="caption">Quando eu tive certeza que era você ❤️❤️✨</div>
+            </div>
+    
+            <!-- Momento 3 -->
+            <div class="photo-item hidden">
+                <img src="./img/ju1.jpeg" alt="Foto 3">
+                <div class="caption">minha "primeira" visita incrivel ❤️❤️🌹</div>
+            </div>
+    
+            <!-- Momento 4 -->
+            <div class="photo-item hidden">
+                <img src="./img/ju2.jpeg "alt="Foto 4">
+                <div class="caption"> 2 visita incrivel... amor Cada risada, cada momento ao seu lado é um tesouro minha vida ❤️❤️🎈</div>
+            </div>
+    
+            <!-- Momento 5 -->
+            <div class="photo-item hidden">
+                <img src="./img/ju5.jpeg" alt="Foto 5">
+                <div class="caption"> meu primeiro aniversário com o amor da minha ❤️❤️🤝</div>
+            </div>
+    
+            <!-- Momento 6 -->
+            <div class="photo-item hidden">
+                <img src="./img/ju6.jpeg" alt="Foto 6">
+                <div class="caption"> Para todo o sempre, eu te amo! 🤍🤍💍</div>
+            </div>
+        </div>
+
+        <!-- Mensagem Final Oculta -->
+        <div id="final-message" class="hidden-text">
+            <div class="love-letter">
+                <h2>Sabe porque esses espaços vazios?</h2>
+                <h3>porque a nossa historia continua... até a eternidade</h3>
+                <br>
+                <br>
+                <h2>Meu destino é viver você... </h2>
+                <p>
+                    Olhando para essas fotos, percebo que cada momento ao seu lado não é apenas uma memória, 
+                    mas um pedaço da felicidade que eu sempre busquei. Você transformou minha vida em um 
+                    lugar mais bonito e cheio de cor.
+                </p>
+                <p>
+                    Obrigado por ser meu porto seguro, por ser quem eu posso confiar 100% e por ser o amor da minha vida. 
+                    Que o nosso amor creça  cada dia mais á cada amanhecer.
+                </p>
+                <p class="signature">EU TE AMO INFINITAMENTE!!! ❤️❤️❤️❤️</p>
+            </div>
+        </div>
+
+        <main class="container">
+        <div class="gallery">
+            <!-- Momento 1 -->
+            <div class="photo-item hidden">
+                <img src="" alt="Foto 1">
+                <div class="caption">continua... 🤍🤍💍</div>
+            </div>
+    
+            <!-- Momento 2 -->
+            <div class="photo-item hidden">
+                <img src="" alt="Foto 2">
+                <div class="caption">continua... 🤍🤍💍</div>
+            </div>
+    
+            <!-- Momento 3 -->
+            <div class="photo-item hidden">
+                <img src="" alt="Foto 3">
+                <div class="caption">continua... 🤍🤍💍</div>
+            </div>
+    
+            
+
+    </main>
+
+    <script>
+           let index = 0;
+    const photos = document.querySelectorAll('.photo-item');
+    const finalMessage = document.getElementById('final-message');
+
+    document.addEventListener('click', () => {
+        // Se ainda houver fotos para mostrar
+        if (index < photos.length) {
+            photos[index].classList.remove('hidden');
+            photos[index].classList.add('show');
+            photos[index].scrollIntoView({ behavior: 'smooth', block: 'center' });
+            index++;
+        } 
+        // Se as fotos acabaram, o próximo clique mostra o texto
+        else if (finalMessage && !finalMessage.classList.contains('reveal')) {
+            finalMessage.classList.add('reveal');
+            finalMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+    });
+
+    </script>
+</body>
+</html>

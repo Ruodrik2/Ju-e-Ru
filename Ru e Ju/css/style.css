@@ -1,0 +1,103 @@
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fff5f7; /* Um rosa bem clarinho */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #4a4a4a;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.container {
+    padding: 20px;
+    max-width: 600px; /* Ideal para leitura no celular */
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* Cabeçalho */
+header {
+    padding: 40px 0;
+    background: linear-gradient(to bottom, #ff9a9e, #fecfef);
+    color: white;
+    border-radius: 0 0 30px 30px;
+    margin-bottom: 20px;
+}
+
+h1 { font-size: 1.8rem; margin-bottom: 10px; }
+
+/* Galeria de Fotos */
+.gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.photo-item {
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.photo-item img {
+    width: 100%; /* Faz a imagem ocupar a largura do celular */
+    height: auto;
+    border-radius: 10px;
+    display: block;
+}
+
+.caption {
+    margin-top: 15px;
+    font-style: italic;
+    color: #d63384;
+    font-weight: 500;
+}
+
+/* Efeitos de Exibição (JavaScript usa isso) */
+.hidden {
+    display: none;
+    opacity: 0;
+}
+
+.show {
+    display: block;
+    animation: fadeIn 0.8s ease forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Carta de Amor Final */
+.hidden-text {
+    display: none;
+    margin-top: 40px;
+    padding: 30px 20px;
+}
+
+.reveal {
+    display: block;
+    animation: fadeIn 1.5s ease;
+}
+
+.love-letter {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    border: 2px dashed #ff9a9e;
+}
+
+.signature {
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #ff4d6d;
+}
